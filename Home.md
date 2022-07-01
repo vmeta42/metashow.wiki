@@ -13,7 +13,7 @@ The meeting is typically comprised of 3 parts:
 **Meeting Invitation**:
 * Join Zoom Meeting：https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09 
 * Meeting Number：963 1741 5040  
-* Access Code：P8qcPc 
+* Access Code：12345678 
  
 **Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]
 
