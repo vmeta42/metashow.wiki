@@ -24,3 +24,14 @@ The meeting is typically comprised of 3 parts:
 | 2022.5.25    | @zhang hu |[ Meeting_Notes_20220525](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20220525) |
 |2022.06.08    | @zhang hu |[ Meeting_Notes_20220608](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20220608) |
 |2022.06.22|@zhang hu|[ Meeting_Notes_20220622](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20220622)|
+
+
+## Action Items
+| | Action Item                | Owner         | Status  |  Due Date | 
+| :--- | :------------------------- | :------------- | :--------| :------------ | 
+|1 | 完成prometheus+alertmanager的告警 | Hu | Ongoing | 7月31日前 |
+|2 | 调研grafana告警是否支持template类型的dashboard | Hu | Ongoing |   7月13日前 |
+|3 | 调研集成prometheusrule在dashboard中展示 | Hu | Pending|   7月20日前 |
+|4 | 其他组件如：zabbix、openstack的告警添加  | Liu & Wang | Ongoing | 7月31日前 |
+|5 | 完善grafana图表展示，调研如何展示用户自定义图表 | Hu | Pending|  8月10日 |
+|6 | 调研用户方便的方式设置自定义告警 | Hu |  Pending |  8月20日 |
