@@ -33,6 +33,7 @@ The meeting is typically comprised of 3 parts:
 |2022.09.28|@zhang hu|[ Meeting_Notes_20220928](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20220928)|
 |2022.10.12|@zhang hu|[ Meeting_Notes_20221012](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221012)|
 |2022.10.26|@zhang hu|[ Meeting_Notes_20221026](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221026)|
+|2022.11.09|@zhang hu|[ Meeting_Notes_20221109](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221109)|
 
 ## Action Items
 | | Action Item                | Owner         | Status  |  Due Date | 
