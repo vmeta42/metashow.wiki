@@ -35,7 +35,7 @@ The meeting is typically comprised of 3 parts:
 |2022.10.26|@zhang hu|[ Meeting_Notes_20221026](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221026)|
 |2022.11.09|@zhang hu|[ Meeting_Notes_20221109](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221109)|
 |2022.11.23|@zhang hu|[ Meeting_Notes_20221123](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221123)|
-
+|2022.12.07|@zhang hu|[ Meeting_Notes_20221207](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20221207)|
 
 
 ## Action Items
