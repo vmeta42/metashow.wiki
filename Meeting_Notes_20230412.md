@@ -6,8 +6,8 @@
 **关键产出与决定**：  
 | Action                                                         | 负责人 | 预计完成时间 |  任务进度|
 | :---------------------------------------------------------- | :----- | :---------- | :--------- |
-|[Metashow项目全景架构图](https://github.com/vmeta42/metashow/issues/33)|华勇|2023.4.31|新增|
-|[梳理监控经验，为开源做准备](https://github.com/vmeta42/metashow/issues/34)|张虎、Patrick|2023.4.31|0%|
+|[Metashow项目全景架构图](https://github.com/vmeta42/metashow/issues/33)|华勇|2023.4.31|0%|
+|[梳理监控经验，为开源做准备](https://github.com/vmeta42/metashow/issues/34)|张虎|2023.4.31|10%|
 |[quickstart demo](https://github.com/vmeta42/metashow/issues/26)|张虎|2023.4.31|20%|
 |梳理资源分配方案及今年版本迭代规划|张虎|2023.4.31|20%|
 |确定MetaSHow Releases时间|张虎|2023.4.31|0%|
