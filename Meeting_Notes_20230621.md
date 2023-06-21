@@ -7,7 +7,7 @@
 
 | Action                                                       | 负责人 | 预计完成时间 | 任务进度 |
 | :----------------------------------------------------------- | :----- | :----------- | :------- |
-| [MetaShow与观测云功能对比调研]| 张虎   | 2023.7.31    | 0%       |
+| MetaShow与观测云功能对比调研| 张虎   | 2023.7.31    | 0%       |
 | [Metashow项目全景架构图](https://github.com/vmeta42/metashow/issues/33) | 华勇   | 2023.7.31    | 0%       |
 | [梳理监控经验，为开源做准备](https://github.com/vmeta42/metashow/issues/34) | 张虎   | 2023.7.31    | 10%      |
 | [quickstart demo](https://github.com/vmeta42/metashow/issues/26) | 张虎   | 22023.7.31   | 20%      |
