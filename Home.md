@@ -49,7 +49,7 @@ The meeting is typically comprised of 3 parts:
 |2023.04.12|@zhang hu|[ Meeting_Notes_20230412](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20230412)|
 |2023.04.26|@zhang hu|[ Meeting_Notes_20230426](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20230426)|
 |2023.06.21|@zhang hu|[ Meeting_Notes_20230621](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20230621)|
-
+|2023.07.05|@zhang hu|[ Meeting_Notes_20230705](https://github.com/vmeta42/metashow/wiki/Meeting_Notes_20230705)|
 ## Action Items
 | | Action Item                | Owner         | Status  |  Due Date | 
 | :--- | :------------------------- | :------------- | :--------| :------------ | 
