@@ -12,3 +12,5 @@
 | 梳理资源分配方案及今年版本迭代规划                           | 张虎   | 2023.9.30   | 20%      |
 | [update the ceph dashboards](https://github.com/vmeta42/metashow/issues/18) | 黄兴阁 | 2023.9.30    | 50%      |
 | [submit the exporters](https://github.com/vmeta42/metashow/issues/19) | 刘昊   | 2023.9.30    | 60%      |
+
+探索与AI结合，实现语音监控报表
